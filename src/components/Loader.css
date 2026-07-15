@@ -1,0 +1,71 @@
+.loader-container{
+
+  min-height:100vh;
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:center;
+
+  align-items:center;
+
+
+  background:
+
+  linear-gradient(
+  135deg,
+  #020617,
+  #111827
+  );
+
+
+  color:white;
+
+}
+
+
+
+.cab-loader{
+
+  font-size:70px;
+
+  animation:drive 1.5s infinite;
+
+}
+
+
+
+.loader-container h2{
+
+  color:#ffd700;
+
+}
+
+
+
+@keyframes drive{
+
+
+  0%{
+
+    transform:translateX(-40px);
+
+  }
+
+
+  50%{
+
+    transform:translateX(40px);
+
+  }
+
+
+  100%{
+
+    transform:translateX(-40px);
+
+  }
+
+
+}
